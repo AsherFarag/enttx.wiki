@@ -1,7 +1,9 @@
+# Introduction
+
 Games
 
-### Quintuple-linked list
+## Quintuple-linked list
 
-### Iteration
+## Iteration
 
-### Deletion Policy
+## Deletion Policy
