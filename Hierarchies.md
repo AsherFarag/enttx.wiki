@@ -1,6 +1,8 @@
+# Crash Course: hierarchies
+# Table of Contents
+* [Introduction]()
+* 
 # Introduction
-
-Games
 
 ## Quintuple-linked list
 
